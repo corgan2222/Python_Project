@@ -1,11 +1,14 @@
 import math
 
 pos = [0, 0]
+ab_s = ascii(45)
+print(ab_s)
+print("Hinton")
 # while True:
 #     s = float(input("Enter Steps:   \n\n"))
 #     if not s:
 #         break
-#     movement = s.split(" ")
+#     movement = s.split(" ")s
 #     direction = movement[0]
 #     steps = int(movement([1]))
 #     if direction == "UP":
