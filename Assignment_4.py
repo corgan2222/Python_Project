@@ -68,21 +68,100 @@ print("\n\nQ(4):\nGiven Values For Distance\nLatitude 1 : %d\nLongitude 1 : %d\n
     lat_1, lon_1, lat_2, lon_2))
 print("\nDistance Between Locations : %d km" % distance_calculator(lat_1, lon_1, lat_2, lon_2))
 
-
 # Q(5): Bank system. with Options:  cash withdraw, cash credit, change password. with user Input
+
+print("\n\nQ(5):\n")
+
+account_name = ""
+deposit_amount = 0
+created_password = ""
 
 
 def banking():
-    return
+    print("---------Apna Bank---------")
+    print("Enter 0 For Create Account")
+    print("Enter 1 For Cash Withdrawal")
+    print("Enter 2 For Cash Deposit")
+    print("Enter 3 For Change Password")
+    print("Enter 4 For Account Information")
+    print("Enter 5 For Exit Banking")
+    print("---------------------------")
+    inp = int(input("\nEnter Your Option\n"))
+    if inp == 0:
+        create_account()
+        return
+    elif inp == 1:
+        cash_withdraw()
+        return
+    elif inp == 2:
+        cash_credit()
+        return
+    elif inp == 3:
+        change_password()
+        return
+    elif inp == 4:
+        account_information()
+        return
+    else:
+        print("Exit Successfully")
+        return
+
+
+def create_account():
+    acc_name = input("Enter Your Name : ")
+    dep_amt = int(input("Enter Deposit Amount : "))
+    pass_word = input("Enter Your Password")
+    global account_name, deposit_amount, created_password
+    account_name = acc_name
+    deposit_amount = dep_amt
+    created_password = pass_word
+    print("\nAccount Created Successfully\n")
+    return banking()
 
 
 def cash_withdraw():
-    return
+    with_amt = int(input("Enter Withdrawal Amount : "))
+    global deposit_amount
+    if with_amt < deposit_amount:
+        deposit_amount = deposit_amount - with_amt
+        print("\nCash Withdrawal Successfully\n")
+        print("Current Balance is : %d\n" % deposit_amount)
+    else:
+        print("\nInsufficient Account Balance\n")
+    return banking()
 
 
 def cash_credit():
-    return
+    dep_amt = int(input("Enter Deposit Amount : "))
+    global deposit_amount
+    deposit_amount = deposit_amount + dep_amt
+    print("\nCash Deposit Successfully\n")
+    print("Current Balance is : %d\n" % deposit_amount)
+    return banking()
 
 
 def change_password():
-    return
+    global created_password
+    chge_pass = input("Enter Old Password : ")
+    if created_password == chge_pass:
+        new_pass = input("Enter New Password : ")
+        created_password = new_pass
+        print("\nPassword Changed Successfully\n")
+    else:
+        print("\nWrong Password Try Again\n")
+    return banking()
+
+
+def account_information():
+    global created_password, deposit_amount, account_name
+    print("---------Account Information---------")
+    print("\nAccount Name : %s\nAccount Balance : %d\nAccount Password: %s\n" % (
+        account_name, deposit_amount, created_password))
+    print("-------------------------------------")
+
+    return banking()
+
+
+banking()
+
+
