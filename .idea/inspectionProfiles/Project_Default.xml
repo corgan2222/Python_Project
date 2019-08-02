@@ -6,6 +6,7 @@
         <list>
           <option value="Assignment_2.*" />
           <option value="float.split" />
+          <option value="int.split" />
         </list>
       </option>
     </inspection_tool>
