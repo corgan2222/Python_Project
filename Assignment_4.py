@@ -1,6 +1,5 @@
 import time as t1
 import math as m1
-import datetime as day_time
 
 
 # Q(1): A Robot moves in a Plane starting from the origin point (0,0). The robot can move toward UP, DOWN, LEFT, RIGHT
@@ -78,15 +77,16 @@ created_password = ""
 
 
 def banking():
-    print("---------Apna Bank---------")
+    print("------------Apna Bank------------")
     print("Enter 0 For Create Account")
     print("Enter 1 For Cash Withdrawal")
     print("Enter 2 For Cash Deposit")
     print("Enter 3 For Change Password")
     print("Enter 4 For Account Information")
     print("Enter 5 For Exit Banking")
-    print("---------------------------")
-    inp = int(input("\nEnter Your Option\n"))
+    print("---------------------------------")
+    inp = int(input("\nEnter Your Option -: "))
+    print("\n")
     if inp == 0:
         create_account()
         return
@@ -108,18 +108,21 @@ def banking():
 
 
 def create_account():
+    print("---------Create Account---------")
     acc_name = input("Enter Your Name : ")
     dep_amt = int(input("Enter Deposit Amount : "))
-    pass_word = input("Enter Your Password")
+    pass_word = input("Enter Your Password : ")
     global account_name, deposit_amount, created_password
     account_name = acc_name
     deposit_amount = dep_amt
     created_password = pass_word
     print("\nAccount Created Successfully\n")
+    print("---------------------------------")
     return banking()
 
 
 def cash_withdraw():
+    print("---------Cash Withdrawal---------")
     with_amt = int(input("Enter Withdrawal Amount : "))
     global deposit_amount
     if with_amt < deposit_amount:
@@ -128,19 +131,23 @@ def cash_withdraw():
         print("Current Balance is : %d\n" % deposit_amount)
     else:
         print("\nInsufficient Account Balance\n")
+    print("---------------------------------")
     return banking()
 
 
 def cash_credit():
+    print("---------Cash Deposit---------")
     dep_amt = int(input("Enter Deposit Amount : "))
     global deposit_amount
     deposit_amount = deposit_amount + dep_amt
     print("\nCash Deposit Successfully\n")
     print("Current Balance is : %d\n" % deposit_amount)
+    print("-------------------------------")
     return banking()
 
 
 def change_password():
+    print("---------Change Password---------")
     global created_password
     chge_pass = input("Enter Old Password : ")
     if created_password == chge_pass:
@@ -149,19 +156,22 @@ def change_password():
         print("\nPassword Changed Successfully\n")
     else:
         print("\nWrong Password Try Again\n")
+    print("----------------------------------")
     return banking()
 
 
 def account_information():
-    global created_password, deposit_amount, account_name
     print("---------Account Information---------")
+    global created_password, deposit_amount, account_name
     print("\nAccount Name : %s\nAccount Balance : %d\nAccount Password: %s\n" % (
         account_name, deposit_amount, created_password))
     print("-------------------------------------")
-
     return banking()
 
 
 banking()
 
-
+# Q(6): Write a program which will find all such numbers which are divisible by 7 but are
+# not a multiple of 5, between 2000 and 3200 (both included). The numbers obtained
+# should be printed in a comma-separated sequence on a single line.
+print("\n\nQ(6):\n")
