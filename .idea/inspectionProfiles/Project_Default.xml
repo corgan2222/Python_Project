@@ -16,6 +16,7 @@
           <option value="int.split" />
           <option value="mysql.connector.Error" />
           <option value="mysql.errors" />
+          <option value="list.split" />
         </list>
       </option>
     </inspection_tool>

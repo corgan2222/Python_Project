@@ -252,33 +252,81 @@ input_lines = []
 print("Enter Words Sequence : ")
 
 while True:
-    words_input = input("-:: ")
+    words_input = input("-: ")
     if not words_input:
         break
     input_lines.append(words_input.upper())
+for x in input_lines:
+    print(x)
 
-print(input_lines)
-
-# Q(12): sequence of lines as input and prints the lines after all characters in the sentence capitalized.
+# Q(12): Remove all duplicate words and sort them alphanumerically.
 print("\n\nQ(12):\n")
-words_seq = input("Enter Sequence of Words Separated By WhiteSpace : ").split(' ')
-words_set = set(words_seq)
-print(' '.join(sorted(words_set)))
-print(words_set)
+words_seq = input("Words Separated By WhiteSpace : ")
+seq_split = words_seq.split(' ')
+words_set = set(seq_split)
+seq_wd = ' '.join(sorted(words_set))
+print("Removed Duplicate Words,Sorted : ", seq_wd)
+print("Given Paragraph : ", words_seq)
+
+# Q(13): sequence of comma separated 4 digit binary no. and check they are divisible by 5 or not
+print("\n\nQ(13):\n")
 
 
-def string_test(s):
+def binary_conversion(binary_val):
+    out_binary = []
+    bin_val = binary_val.split(",")
+    num_val = [x1 for x1 in bin_val]
+    for p in num_val:
+        x1 = int(p, 2)
+        if not x1 % 5:
+            out_binary.append(p)
+    out_put = ','.join(out_binary)
+    return out_put
+
+
+inp_val = input("Enter 4 Digit Binary Values Comma Separated : ")
+print("Divisible By 5 or Not, Printing in Binary Number : ", binary_conversion(inp_val))
+
+# Q(14): program that accepts a sentence and calculate the number of upper case letters and lower case letters
+print("\n\nQ(14):\n")
+
+
+def string_test(string_val):
     d = {"UPPER_CASE": 0, "LOWER_CASE": 0}
-    for c in s:
-        if c.isupper():
+    for val in string_val:
+        if val.isupper():
             d["UPPER_CASE"] += 1
-        elif c.islower():
+        elif val.islower():
             d["LOWER_CASE"] += 1
         else:
             pass
-    print("Original String : ", s)
-    print("No. of Upper case characters : ", d["UPPER_CASE"])
-    print("No. of Lower case Characters : ", d["LOWER_CASE"])
+    print("Given String : ", string_val)
+    print("Uppercase Alphabets : ", d["UPPER_CASE"])
+    print("Lowercase Alphabets : ", d["LOWER_CASE"])
 
 
-string_test('The quick Brown Fox')
+string_test(input("String Lower & Upper Case Count : "))
+
+# Q(15): Examples of Fsum and Sum
+print("\n\nQ(15):\n")
+
+set_list = {1, 2, 3, 1.2}  # set
+dict_list = {1: 1.2, 2: 2.1, 3: .1}  # dictionary
+tuple_list = (1, 2, 3.0)  # tuple
+list_list = [1, 0.2, 3]  # list
+frozenset_list = frozenset([2, 1.3, 4])  # frozenset
+
+print("------------Fsum Examples For Python Data types-------------")
+print(" Fsum of Sets...... || ", m1.fsum(set_list), " || Data Type ||", type(set_list))
+print(" Fsum of Dictionary || ", m1.fsum(dict_list.values()), " || Data Type ||", type(dict_list))
+print(" Fsum of Tuples.... || ", m1.fsum(tuple_list), " || Data Type ||", type(tuple_list))
+print(" Fsum of List...... || ", m1.fsum(list_list), " || Data Type ||", type(list_list))
+print(" Fsum of FrozenSets || ", m1.fsum(frozenset_list), " || Data Type ||", type(frozenset_list))
+print("------------------------------------------------------------")
+print("------------Fsum Examples For Python Data types-------------")
+print(" Sum of Sets...... || ", sum(set_list), " || Data Type ||", type(set_list))
+print(" Sum of Dictionary || ", sum(dict_list.values()), " || Data Type ||", type(dict_list))
+print(" Sum of Tuples.... || ", sum(tuple_list), " || Data Type ||", type(tuple_list))
+print(" Sum of List...... || ", sum(list_list), " || Data Type ||", type(list_list))
+print(" Sum of FrozenSets || ", sum(frozenset_list), " || Data Type ||", type(frozenset_list))
+print("------------------------------------------------------------")
