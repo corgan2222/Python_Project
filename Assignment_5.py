@@ -170,3 +170,4 @@ npy_mat3 = np.random.randint(10, size=(4, 4))
 npy_mat4 = np.matrix.view(npy_mat3)
 print("", npy_mat3, "\n")
 print(npy_mat4)
+###
