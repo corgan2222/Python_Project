@@ -1,4 +1,4 @@
-#!C:\Users\Varun\PycharmProjects\Assignments\venv\Scripts\python.exe
+#!c:\users\varun\pycharmprojects\assignments\venv\scripts\python.exe
 
 # $Id: rst2xetex.py 7847 2015-03-17 17:30:47Z milde $
 # Author: Guenter Milde

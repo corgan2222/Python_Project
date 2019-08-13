@@ -1,4 +1,4 @@
-#!C:\Users\Varun\PycharmProjects\Assignments\venv\Scripts\python.exe
+#!c:\users\varun\pycharmprojects\assignments\venv\scripts\python.exe
 
 # $Id: rst2odt.py 5839 2009-01-07 19:09:28Z dkuhlman $
 # Author: Dave Kuhlman <dkuhlman@rexx.com>

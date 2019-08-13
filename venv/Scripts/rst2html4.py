@@ -1,4 +1,4 @@
-#!C:\Users\Varun\PycharmProjects\Assignments\venv\Scripts\python.exe
+#!c:\users\varun\pycharmprojects\assignments\venv\scripts\python.exe
 
 # $Id: rst2html4.py 7994 2016-12-10 17:41:45Z milde $
 # Author: David Goodger <goodger@python.org>

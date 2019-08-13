@@ -1,4 +1,4 @@
-#!C:\Users\Varun\PycharmProjects\Assignments\venv\Scripts\python.exe
+#!c:\users\varun\pycharmprojects\assignments\venv\scripts\python.exe
 # -*- coding: utf8 -*-
 # :Copyright: © 2015 Günter Milde.
 # :License: Released under the terms of the `2-Clause BSD license`_, in short:
